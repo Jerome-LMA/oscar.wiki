@@ -9,4 +9,4 @@
 * arbitrary number of sidebands
 * possibility to tune the demodulation phase
 * clean the code, new function names, implement proper parser for all functions
-* add astigmatic cavity calculations (> 2 mirrors), pseudo 3D computation to reduce the astigmatism
+* add astigmatic cavity calculations (> 2 mirrors), pseudo 3D computation to demonstrate the possibility to compensate the astigmatism
